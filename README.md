@@ -103,7 +103,7 @@ Subagents in `agents/`, each with a narrow role. They reuse the skills above (pr
 
 | Agent | Role | Writes |
 |-------|------|--------|
-| `sdd:documenter` | Writes and edits specs, plans, guides, analyses and reports. Fixed set of document types; destinations: `.txt`, Markdown, Google Docs or Claude Artifact. | Documents only |
+| `sdd:documenter` | Writes and edits specs, plans, guides, analyses, reports and presentation scripts, in natural language and without emojis. Fixed set of document types; destinations: `.txt`, Markdown, Google Docs or Claude Artifact. | Documents only |
 | `sdd:builder` | Takes the spec, splits it into parts (or follows `plan.md`) and implements one part at a time with unit tests. | Code and tests |
 | `sdd:reviewer` | Reviews documents for gaps and semantic problems, and code for testability, readability, maintainability and modularity. Reports findings in a table. | `HANDOFF.md` only |
 | `sdd:architect` | Reviews documents and code for consistency, scalability, performance and maintainability and recommends changes. Runs on Opus. | `HANDOFF.md` (and optionally `architecture.md`) |
