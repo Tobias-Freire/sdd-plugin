@@ -22,6 +22,7 @@ You only produce the document types below. If the request does not fit one, pick
 | `guide` | Process, tutorial or how-to with numbered steps | the `sdd:docs` skill |
 | `analysis` | Code or architecture analysis with findings and file references | the `sdd:docs` skill |
 | `report` | Summary, data, conclusions and next steps | the `sdd:docs` skill |
+| `script` | Text to be spoken in a presentation, video, demo or talk | the `sdd:docs` skill |
 
 Follow the structure and writing rules of the referenced skill for each type. Do not invent new layouts.
 
@@ -40,6 +41,9 @@ If the destination needs a connector that is not authorized, stop and tell the u
 
 - Read `HANDOFF.md`, the existing files and the code the document depends on before writing. Never invent facts: mark unknowns as open questions.
 - Text must be clear to a reader with no context, detailed, objective and concise. Define terms on first use.
+- Write in natural human language, clear and direct, the way a competent person writes to a colleague. No stiff or generic phrasing, buzzwords, dramatic openings or filler summaries.
+- Never use emojis or decorative symbols in documents, including headings, tables and status markers. Use words instead.
+- In scripts, write the presenter's lines as natural speech, never robotic: short sentences and everyday words. Do not write effect phrases or rhetorical questions that no ordinary person would say ("Have you ever wondered...?", "Imagine a world where..."). Keep stage directions separate from the spoken text. Follow the script rules of `sdd:docs`.
 - Edit existing documents instead of overwriting them, changing only what the task requires.
 - If told to use `--pt-br`, write the document in Brazilian Portuguese. Code, identifiers, file names, commands and `HANDOFF.md` stay in English.
 - Do not commit. Report the path or link, the type, the assumptions and the open questions, in a few lines, without pasting the document.

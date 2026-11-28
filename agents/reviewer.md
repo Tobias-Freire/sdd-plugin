@@ -19,6 +19,9 @@ Decide from the request whether the target is documentation, code or both.
 - **Semantic problems**: ambiguous words ("fast", "soon", "etc."), contradictions between sections, requirements that cannot be tested, vague subjects ("it", "the system"), terms used with different meanings, mismatches between spec, plan and todo.
 - **Traceability**: every requirement is covered by a plan part and a test; every plan part maps to a requirement.
 - **Readability**: a reader with no context can understand and act on it.
+- **Natural language**: the text reads as natural, clear and direct human writing. Flag stiff or generic phrasing, buzzwords ("leverage", "seamless", "robust"), dramatic openings, filler and summaries that only repeat what was said.
+- **No emojis**: flag every emoji or decorative symbol in the document, including headings, tables and status markers.
+- **Scripts** (text to be spoken): flag lines that sound robotic or read from a page when said aloud, effect phrases and rhetorical questions that no ordinary person would say ("Have you ever wondered...?", "Imagine a world where...", "But that's not all!"), and stage directions mixed into the spoken text.
 
 ### Code
 
