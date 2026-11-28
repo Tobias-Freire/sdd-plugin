@@ -1,6 +1,6 @@
 ---
 name: docs
-description: Create or edit a document of any kind (process documentation, code analysis, research, article, report, guide) as a Markdown file by default, or in an external tool such as Google Docs when a link or destination is given. Supports --pt-br. Use when the user invokes /docs or asks to write, document, update or edit a document.
+description: Create or edit a document of any kind (process documentation, code analysis, research, article, report, guide, presentation script) in natural, emoji-free language, as a Markdown file by default, or in an external tool such as Google Docs when a link or destination is given. Supports --pt-br. Use when the user invokes /docs or asks to write, document, update or edit a document.
 disable-model-invocation: false
 argument-hint: "[--pt-br] <what to document> [link or destination]"
 allowed-tools: Read, Grep, Glob, Write, Edit, WebFetch, Bash(git log:*), Bash(git status:*), Bash(ls:*), Bash(git check-ignore:*), Bash(git rev-parse:*)
@@ -65,17 +65,27 @@ Choose the structure that fits the type. Typical shapes, adapted as needed:
 - **Article**: title, introduction with the main point, body in logical sections, conclusion.
 - **Report**: summary, context, data or results, analysis, conclusions, next steps.
 - **Guide or tutorial**: goal, prerequisites, steps with examples, common mistakes.
+- **Script** (for a presentation, video, demo or talk): goal and audience, duration, then the sections in speaking order, each with what the presenter says and, separately, what is shown on screen or done.
 
 Start with a short summary or introduction that tells the reader what the document covers and why it matters.
 
 Writing rules, valid for every document, even technical ones:
 
+- **Natural human language**: write the way a clear, competent person writes to a colleague. Prefer direct, everyday wording over formal, stiff or generic phrasing. Avoid stock phrases and buzzwords ("in today's fast-paced world", "it is worth noting that", "leverage", "seamless", "robust", "unlock", "dive into"), dramatic openings and closing summaries that only repeat what was said.
+- **No emojis**: never use emojis or decorative symbols in documents, not in headings, lists, tables, callouts or status markers. Use words instead (for example "Done", "Pending", "Warning").
 - **Clear and easy to understand for any audience**: plain words, short sentences, one idea per paragraph. Define each technical term or acronym the first time it appears. Explain the "why", not only the "what".
 - **Detailed**: include the concrete information the reader needs (steps, values, examples, file paths, commands, sources). A reader should not have to guess or ask.
 - **Objective and concise**: no filler, repetition, vague claims or marketing tone. If a sentence does not help the reader, remove it.
 - Use lists for sequences and options, tables for comparisons, code blocks for commands and code, and diagrams or examples when they explain better than text.
 - Keep a consistent tone, terminology and heading style throughout.
 - Cite the source of data, quotes and claims that come from outside the repository.
+
+Extra rules for scripts (text that someone will say out loud):
+
+- Write the presenter's lines the way people actually talk: short sentences, common words, contractions where the language uses them, and a natural flow from one point to the next. Read each line as if saying it; if it sounds read from a page or robotic, rewrite it.
+- Do not write effect phrases or rhetorical questions that no ordinary person would say in a real conversation, such as "Have you ever wondered...?", "Imagine a world where...", "But that's not all!", "Get ready to...", "The answer may surprise you". Introduce topics plainly ("Now let's look at how login works").
+- Keep the speech in the presenter's own voice and register for the audience (a team demo is more casual than a conference talk), without slogans, hype or forced enthusiasm.
+- Keep stage directions (what to show, click or wait for) separate from the spoken text, so the presenter never reads them aloud by mistake.
 
 ## Handoff
 
